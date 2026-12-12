@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SUMIT FF STORE | Free Fire Accounts</title>
+<meta name="description" content="Browse Free Fire gaming accounts. View account details, pricing and availability.">
+<meta name="robots" content="index,follow"><meta name="theme-color" content="#08060d">
+<meta property="og:title" content="SUMIT FF STORE"><meta property="og:description" content="Premium Free Fire accounts at great prices.">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><button class="back" onclick="history.back()">‹</button><div class="brand">⚡ SUMIT <span>FF STORE</span></div><button class="profile" onclick="showAccount()">◉ PROFILE</button></header>
+<main>
+<section class="hero"><div class="hero-copy"><small>PREMIUM GAMING MARKETPLACE</small><h1>LEGENDARY<br><em>ACCOUNTS</em></h1><p>Find your next Free Fire account.</p></div><div class="hero-art">🔥</div></section>
+<div class="search"><span>⌕</span><input id="search" placeholder="Search by FF ID, price, level..." oninput="render()"></div>
+<section><div class="section-head"><h2>FEATURED IDS</h2><small id="count"></small></div><div id="products" class="products"></div></section>
+<section class="proof-section"><h2>CUSTOMER PROOFS</h2><p class="muted">Real customer feedback and successful orders</p><div id="proofs" class="proofs"></div></section>
+</main>
+<nav class="bottom"><button class="active" onclick="scrollTo(0,0)">⌂<small>STORE</small></button><button onclick="showAccount()">◉<small>ACCOUNT</small></button><button onclick="document.querySelector('.proof-section').scrollIntoView()">▣<small>PROOF</small></button><button onclick="showAdmin()">⚙<small>ADMIN</small></button></nav>
+<div class="modal" id="modal"><div class="panel"><button class="close" onclick="closeModal()">×</button><div id="modalBody"></div></div></div>
+<footer>© <span id="year"></span> SUMIT FF STORE · Demo marketplace</footer>
+</body></html>
